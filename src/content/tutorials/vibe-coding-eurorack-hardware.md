@@ -14,7 +14,7 @@ order: 3
 draft: false
 songs: []
 ---
-## Boy: one board, three apps
+## Boy, a vibe-coded Eurorack platform
 
 Boy is a Eurorack module platform. Its board carries more inputs and outputs than any one 10HP
 panel can use, and an [n8synth](https://www.n8synth.co.uk/) control deck of jacks, pots, buttons
@@ -22,7 +22,7 @@ and a screen is wired to it by hand. So the same board becomes different modules
 jumper wires and new firmware, and firmware can change what a jack does: a CV jack can be an input
 or an output, and the DC-coupled audio outs double as CV outs.
 
-There are two versions so far:
+Two boards so far, with four apps between them:
 
 - **Rev A** takes a Teensy 4.1. It runs three apps, chosen at power-on: a **Move companion** that
   brings the Ableton Move into the rack, **Chordal**, a four-voice chord engine, and a port of
@@ -50,7 +50,7 @@ make vibe coding hardware work.
 
 ![Rev A, block by block: each block's parts lit on the board](/opt/boy_blocks_grid.med.webp)
 
-## The blocks
+## The circuit blocks
 
 Four blocks get the full treatment in the video: the research, the choice, the netlist on a
 breadboard, and where it sits on the board. The rest follow at a glance.
@@ -70,7 +70,7 @@ breadboard, and where it sits on the board. The rest follow at a glance.
 | Screen, memory and LEDs | The I2C bus for a hand-wired screen and an EEPROM, and a 5 V buffer for an LED chain |
 | TRS MIDI | Added at the review: an opto in, and the LED chain's buffer out, so the only new part is the opto |
 
-## Breadboard first
+## Breadboard layouts as code
 
 The n8synth board is a solderable breadboard: the same row-and-rail layout as a solderless one, but
 you keep it. That makes the layout, which part goes in which row, the real design work, and the
@@ -85,7 +85,7 @@ That's the real argument for describing a circuit as code: not the drawing, the 
 same idea runs all the way to the PCB, where Boy's deck was wired to the board a batch at a time,
 each batch tested before the next.
 
-## Use it yourself
+## Downloads
 
 Everything is public, and shared as it is: use it at your own risk. Boy carries more than most
 designs need, so it should cut down easily to yours.
@@ -109,7 +109,7 @@ designs need, so it should cut down easily to yours.
   [eurorack_modules](https://github.com/Eight4aWish/eurorack_modules/tree/main/src/teensy_move),
   built with PlatformIO.
 
-## The order
+## The JLCPCB order
 
 Both boards were made and assembled by JLCPCB, from files the scripts wrote.
 

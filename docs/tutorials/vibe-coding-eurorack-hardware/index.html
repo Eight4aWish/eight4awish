@@ -3,13 +3,13 @@
      interchangeable: a photo is of the module in a rack, and where a module runs
      on someone else's board the photo is of THEIR panel. Girl runs on a Ksoloti
      Big Genes, so its photo is a Big Genes front panel - which is what Discord
-     was showing for /modules/girl. The render is always the module's own. --><meta property="og:type" content="website"><meta property="og:title" content="Vibe coding Eurorack Hardware — Eight4aWish"><meta property="og:description" content="Circuit blocks vibe-coded with Claude, built by hand, then made into a PCB."><meta property="og:image" content="https://eight4awish.com/opt/boy_blocks_grid.og.jpg"><meta property="og:url" content="https://eight4awish.com/tutorials/vibe-coding-eurorack-hardware/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Vibe coding Eurorack Hardware — Eight4aWish"><meta name="twitter:description" content="Circuit blocks vibe-coded with Claude, built by hand, then made into a PCB."><meta name="twitter:image" content="https://eight4awish.com/opt/boy_blocks_grid.og.jpg"><link rel="stylesheet" href="/_astro/Base.CwYbVU1P.css"></head><body><header class="site"><div class="wrap"><a class="brand" href="/">Home</a><nav class="site"><a href="/modules/">Modules</a><a href="/tutorials/" class="on">Tutorials</a><a href="/notes/">Notes</a><a href="/about/">About</a></nav></div></header><main class="wrap"><div class="crumb"><a href="/tutorials/">Tutorials</a> / Vibe coding Eurorack Hardware</div><p class="eyebrow" style="margin-top:14px">Circuits as code</p><h1 style="margin:0 0 6px">Vibe coding Eurorack Hardware</h1><p class="sub">Circuit blocks vibe-coded with Claude, built by hand, then made into a PCB.</p><div class="hero-video pending"><img src="/opt/boy_blocks_grid.med.webp" alt="" loading="lazy" decoding="async"><span class="badge">Video coming soon</span></div><div class="prose"><h2 id="boy-one-board-three-apps">Boy: one board, three apps</h2>
+     was showing for /modules/girl. The render is always the module's own. --><meta property="og:type" content="website"><meta property="og:title" content="Vibe coding Eurorack Hardware — Eight4aWish"><meta property="og:description" content="Circuit blocks vibe-coded with Claude, built by hand, then made into a PCB."><meta property="og:image" content="https://eight4awish.com/opt/boy_blocks_grid.og.jpg"><meta property="og:url" content="https://eight4awish.com/tutorials/vibe-coding-eurorack-hardware/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Vibe coding Eurorack Hardware — Eight4aWish"><meta name="twitter:description" content="Circuit blocks vibe-coded with Claude, built by hand, then made into a PCB."><meta name="twitter:image" content="https://eight4awish.com/opt/boy_blocks_grid.og.jpg"><link rel="stylesheet" href="/_astro/Base.CwYbVU1P.css"></head><body><header class="site"><div class="wrap"><a class="brand" href="/">Home</a><nav class="site"><a href="/modules/">Modules</a><a href="/tutorials/" class="on">Tutorials</a><a href="/notes/">Notes</a><a href="/about/">About</a></nav></div></header><main class="wrap"><div class="crumb"><a href="/tutorials/">Tutorials</a> / Vibe coding Eurorack Hardware</div><p class="eyebrow" style="margin-top:14px">Circuits as code</p><h1 style="margin:0 0 6px">Vibe coding Eurorack Hardware</h1><p class="sub">Circuit blocks vibe-coded with Claude, built by hand, then made into a PCB.</p><div class="hero-video pending"><img src="/opt/boy_blocks_grid.med.webp" alt="" loading="lazy" decoding="async"><span class="badge">Video coming soon</span></div><div class="prose"><h2 id="boy-a-vibe-coded-eurorack-platform">Boy, a vibe-coded Eurorack platform</h2>
 <p>Boy is a Eurorack module platform. Its board carries more inputs and outputs than any one 10HP
 panel can use, and an <a href="https://www.n8synth.co.uk/">n8synth</a> control deck of jacks, pots, buttons
 and a screen is wired to it by hand. So the same board becomes different modules with a few
 jumper wires and new firmware, and firmware can change what a jack does: a CV jack can be an input
 or an output, and the DC-coupled audio outs double as CV outs.</p>
-<p>There are two versions so far:</p>
+<p>Two boards so far, with four apps between them:</p>
 <ul>
 <li><strong>Rev A</strong> takes a Teensy 4.1. It runs three apps, chosen at power-on: a <strong>Move companion</strong> that
 brings the Ableton Move into the rack, <strong>Chordal</strong>, a four-voice chord engine, and a port of
@@ -34,7 +34,7 @@ against that netlist.</li>
 <p>The AI does get things wrong, and it sounds just as confident when it does. The checks are what
 make vibe coding hardware work.</p>
 <p><img src="/opt/boy_blocks_grid.med.webp" alt="Rev A, block by block: each block’s parts lit on the board"></p>
-<h2 id="the-blocks">The blocks</h2>
+<h2 id="the-circuit-blocks">The circuit blocks</h2>
 <p>Four blocks get the full treatment in the video: the research, the choice, the netlist on a
 breadboard, and where it sits on the board. The rest follow at a glance.</p>
 <table>
@@ -95,7 +95,7 @@ breadboard, and where it sits on the board. The rest follow at a glance.</p>
 </tr>
 </tbody>
 </table>
-<h2 id="breadboard-first">Breadboard first</h2>
+<h2 id="breadboard-layouts-as-code">Breadboard layouts as code</h2>
 <p>The n8synth board is a solderable breadboard: the same row-and-rail layout as a solderless one, but
 you keep it. That makes the layout, which part goes in which row, the real design work, and the
 thing most likely to go wrong at 11pm with a hot iron in your hand.</p>
@@ -106,7 +106,7 @@ with a test at the end of each, so every block is proved as it goes in rather th
 <p>That’s the real argument for describing a circuit as code: not the drawing, the <strong>checking</strong>. The
 same idea runs all the way to the PCB, where Boy’s deck was wired to the board a batch at a time,
 each batch tested before the next.</p>
-<h2 id="use-it-yourself">Use it yourself</h2>
+<h2 id="downloads">Downloads</h2>
 <p>Everything is public, and shared as it is: use it at your own risk. Boy carries more than most
 designs need, so it should cut down easily to yours.</p>
 <ul>
@@ -129,7 +129,7 @@ in eurorack_electronics, which draws and checks the layouts. Boy’s block layou
 <a href="https://github.com/Eight4aWish/eurorack_modules/tree/main/src/teensy_move">eurorack_modules</a>,
 built with PlatformIO.</li>
 </ul>
-<h2 id="the-order">The order</h2>
+<h2 id="the-jlcpcb-order">The JLCPCB order</h2>
 <p>Both boards were made and assembled by JLCPCB, from files the scripts wrote.</p>
 <table>
 <thead>

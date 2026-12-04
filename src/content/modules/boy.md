@@ -24,7 +24,7 @@ rhyme: *four for a boy*. This is Rev A: a Teensy 4.1 on a board with more inputs
 its 10HP n8synth deck uses, so firmware decides what each jack does. How it was designed, built and
 made is the tutorial [Vibe coding Eurorack Hardware](/tutorials/vibe-coding-eurorack-hardware/).
 
-## Three apps
+## The apps on Rev A
 
 The app is chosen at power-on, and each has its own face mask. The chooser starts the last one
 after 3 seconds; hold the encoder's push for 2 seconds to get back to it.
