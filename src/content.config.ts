@@ -66,7 +66,6 @@ const tutorials = defineCollection({
     chips: z.array(z.string()).default([]),
     repo: z.string().optional(),
     cta: z.string().optional(),                  // where the button goes
-    order: z.number().default(0),
     video: z.string().optional(),                // YouTube id — the page leads with this
     draft: z.boolean().default(false),
     // The page leads with the video; below it, the real rig code annotated block by block.

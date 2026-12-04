@@ -9,7 +9,6 @@ chips:
   - Live Coding
 repo: https://github.com/Eight4aWish
 cta: /tutorials/strudel/
-order: 1
 draft: false
 video: 9yNJnmZVlNY
 songs:

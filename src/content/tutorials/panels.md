@@ -11,7 +11,6 @@ chips:
   - STL / STEP
   - 3D Printing
 repo: https://github.com/Eight4aWish
-order: 2
 draft: true
 songs: []
 ---

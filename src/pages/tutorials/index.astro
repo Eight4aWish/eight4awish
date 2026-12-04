@@ -6,7 +6,8 @@ import page from '../../content/tutorials-index.json'   // CMS → Pages → Tut
 
 const tutorials = (await getCollection('tutorials'))
   .filter((t) => !t.data.draft)
-  .sort((a, b) => a.data.order - b.data.order)
+  // newest first, like the modules and notes: the date is the running order (tools/promote.mjs)
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
 ---
 <Base title={`${page.heading} — Eight4aWish`} nav="tutorials">
   <div class="intro">

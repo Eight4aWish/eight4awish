@@ -8,7 +8,7 @@ const live = (c) => c.filter((e) => !e.data.draft)
 const allModules = live(await getCollection('modules'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
 const tutorials = live(await getCollection('tutorials'))
-  .sort((a, b) => a.data.order - b.data.order)
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
 const latest = allModules.slice(0, home.latestCount)
 // Notes get a strip rather than cards: they are short form, and a row of 220px
 // thumbnails would crowd the modules. The strip sits at the top of the page, so the

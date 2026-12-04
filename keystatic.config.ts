@@ -188,7 +188,6 @@ export default config({
         chips: fields.array(fields.text({ label: 'Chip' }), { label: 'Chips', itemLabel: (p) => p.value }),
         repo: fields.url({ label: 'Repo' }),
         cta: fields.text({ label: 'Button link', description: 'Where the Start/Read button goes.' }),
-        order: fields.integer({ label: 'Order', defaultValue: 0 }),
         video: fields.text({
           label: 'YouTube video id',
           description: 'The page leads with this. Blank shows a "coming soon" slot.',
