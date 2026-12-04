@@ -49,7 +49,7 @@ Everything built or designed, the hardware in the rack and which repo each thing
 <!-- generated:reading -->
 **Tutorials**
 
-- **[Vibe coding Eurorack Hardware](https://eight4awish.com/tutorials/vibe-coding-eurorack-hardware/)**: Circuit blocks vibe-coded with Claude, built by hand, then made into a PCB.
+- **[Vibe coding Eurorack Hardware](https://eight4awish.com/tutorials/vibe-coding-eurorack-hardware/)**: Circuit blocks vibe-coded with Claude, built by hand, then made into a PCB. [Video](https://youtu.be/FQr4_dQQqKI)
 - **[Strudel primer](https://eight4awish.com/tutorials/strudel/)**: Live-code your Eurorack from a browser tab. [Video](https://youtu.be/9yNJnmZVlNY)
 
 **Notes**

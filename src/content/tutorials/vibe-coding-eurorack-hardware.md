@@ -12,6 +12,7 @@ repo: https://github.com/Eight4aWish/eurorack_electronics
 cta: /tutorials/vibe-coding-eurorack-hardware/
 order: 3
 draft: false
+video: FQr4_dQQqKI
 songs: []
 ---
 ## Boy, a vibe-coded Eurorack platform
