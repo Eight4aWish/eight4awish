@@ -74,6 +74,10 @@ Notes:
 - **Secret** (*seven for a secret*) is a chaotic-attractor oscillator: twelve models, V/oct
   and TAME, on the Alchemy SDK. It succeeds the Teensy **Chaos**, whose six attractors are
   its first bank, and since 2026-11-11 runs on that Teensy's hardware too (below). Released 2026-10-02 (page, tag `secret-v1.0.0`); the video is to follow.
+  **In development since 2026-12-08: 1.2.0-dev, twenty-four models on two buttons**, B1 the
+  twelve that hold a pitch and B2 the twelve wild ones, twelve of them new. On the module,
+  not released; the record is `docs/SECRET.md` section 3 in `eurorack_daisy_patch_init`.
+  Secret (Teensy) is to get the same models with a selector of its own, not designed yet.
   It is the other exception to "a panel STL": it runs on the Alchemy Lab, flashed over
   USB-C through Hermetic's own bootloader. The site image is a series-style render
   (`build123d/panels/alchemy_secret.py`). `daisy_chaos/panel/` has an optional PCB
