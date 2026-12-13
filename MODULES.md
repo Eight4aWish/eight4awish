@@ -86,7 +86,7 @@ Notes:
   his Alchemy Lab (`28f3f16`) and his Teensy. Played on 2026-12-13: quantised, but 20 to 40
   cents off by an amount that depends on the model. So, his decision that day, TUNE is now
   a fine tune in the source, two semitones either side of C3 at its centre, unquantised,
-  with V/OCT setting the note and the octave; on his Alchemy Lab since that day (`d183bba`), built for the Teensy and not yet flashed, not yet played. The record,
+  with V/OCT setting the note and the octave; on his Alchemy Lab since that day (`d183bba`) and played there ("that works"), built for the Teensy and not yet flashed. The record,
   with which models hold a note, is `docs/SECRET.md`, "Tuning by the knob". v1.2.0 is
   still the release.
   It is the other exception to "a panel STL": it runs on the Alchemy Lab, flashed over
