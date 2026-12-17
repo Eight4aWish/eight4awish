@@ -40,7 +40,7 @@ tagged release and a downloadable binary.
 | **Girl** | `eurorack_modules` | `src/ksoloti_elements/` | Ksoloti Big Genes | v1.2.3 | MI Elements | MIT |
 | **Silver** | `tiliqua` | `gateware/src/top/silver/` | Tiliqua (FPGA) | mesh-0.6 | original | CERN-OHL-S-2.0 |
 | **Gold** | `tiliqua` | `gateware/src/top/gold/` | Tiliqua (FPGA) | mesh-0.6 | original | CERN-OHL-S-2.0 |
-| **Secret** | `eurorack_daisy_patch_init` | `daisy_chaos/` | Alchemy Lab | v1.2.0 | original (the Teensy Chaos) | MIT |
+| **Secret** | `eurorack_daisy_patch_init` | `daisy_chaos/` | Alchemy Lab | v1.3.0 | original (the Teensy Chaos) | MIT |
 | **Mirth** | `eurorack_daisy_patch_init` | `daisy_neural/` | Daisy Patch Submodule | v1.1.0 | NAM A2-Lite (Keith Shepherd's engine, MIT) | MIT |
 | **Mirth Lite** | `eurorack_daisy_patch_init` | `daisy_neural/` (`make LITE=1`) | Daisy Patch Submodule | v1.1.0 | as Mirth | MIT |
 | **Wish on Alchemy Lab** | `eurorack_daisy_patch_init` | `daisy_beads/` | Alchemy Lab | v1.0.0 | MI Beads | MIT |
@@ -81,16 +81,13 @@ Notes:
   `eurorack_daisy_patch_init`, with a prior-art and sources check of 2026-12-10.
   Secret (Teensy) has the same two lists of twelve on one button since 2026-12-13 (tap,
   hold, longer hold); from 2026-12-09 until then, four banks of six behind a main menu.
-  **Unreleased, 1.3.0-dev:** on 2026-12-12 TUNE went from five octaves (27.5–880 Hz) to
-  three, 55–440 Hz, settling on the nearest semitone when the knob stops; that build is on
-  his Alchemy Lab (`28f3f16`) and his Teensy. Played on 2026-12-13: quantised, but 20 to 40
-  cents off by an amount that depends on the model. So, his decision that day, TUNE is now
-  a fine tune in the source, two semitones either side of C3 at its centre, unquantised,
-  with V/OCT setting the note and the octave; on his Alchemy Lab since that day (`d183bba`) and on his Teensy the same day (`eurorack_modules` `af6b0f9`): "the tuning work really well". Since
-  2026-12-17 both also show the eight models TAME has no hold on: its ring stays dark on the
-  Alchemy Lab (`e23c755`), the Teensy's screen reads `TAME --` (`d31dcb2`). The tuning record,
-  with which models hold a note, is `docs/SECRET.md`, "Tuning by the knob". v1.2.0 is
-  still the release.
+  **v1.3.0, 2026-12-17** (tag `secret-v1.3.0` on `9c256a0`, with its NOTICES), on his
+  Alchemy Lab since that day: **TUNE is a fine tune**, two semitones either side of C3 at
+  its centre, unquantised, with V/OCT setting the note and the octave (it ran 27.5–880 Hz),
+  played since 2026-12-13, "the tuning work really well"; and **TAME's ring stays dark on
+  the eight models TAME has no hold on**. His Teensy has both (`eurorack_modules` `d31dcb2`),
+  its screen reading `TAME --` on the same eight. The tuning record, with which models hold a
+  note, is `docs/SECRET.md`, "Tuning by the knob".
   It is the other exception to "a panel STL": it runs on the Alchemy Lab, flashed over
   USB-C through Hermetic's own bootloader. The site image is a series-style render
   (`build123d/panels/alchemy_secret.py`). `daisy_chaos/panel/` has an optional PCB

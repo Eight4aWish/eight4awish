@@ -12,9 +12,9 @@ panel: /renders/alchemy_lab_secret_flat.png
 status: built
 firmware: https://github.com/Eight4aWish/eurorack_daisy_patch_init/tree/main/daisy_chaos
 binary: >-
-  https://github.com/Eight4aWish/eurorack_daisy_patch_init/releases/download/secret-v1.2.0/secret-v1.2.0.bin
+  https://github.com/Eight4aWish/eurorack_daisy_patch_init/releases/download/secret-v1.3.0/secret-v1.3.0.bin
 extraBinaries: []
-firmwareVersion: v1.2.0
+firmwareVersion: v1.3.0
 flash:
   intro: >-
     The Alchemy Lab ships with Hermetic Modular's own bootloader, so there is
@@ -115,14 +115,14 @@ How much that does depends on the model:
 - **Subtle:** Hindmarsh–Rose's bursts become more regular.
 - **Nothing to tame:** Van der Pol and the Brusselator are periodic already.
 - **Left free:** the six butterflies, Thomas and Sprott H. TAME has no orbit it can
-  hold them on, so the knob does nothing. That is their nature, and for Lorenz and Chua
+  hold them on, so the knob does nothing and its ring stays dark. That is their nature, and for Lorenz and Chua
   it is a known limit of the method.
 
 ## Controls
 
 | Control | Job | Control | Job |
 | --- | --- | --- | --- |
-| **TUNE** | 27.5–880 Hz, plus V/oct on J3 | **CHAOS** | the main parameter — how chaotic; plus CV on J5 |
+| **TUNE** | fine tune, two semitones either side of C3; V/oct on J3 sets the note and the octave | **CHAOS** | the main parameter — how chaotic; plus CV on J5 |
 | **CHAR** | the second parameter — the character within it | **TAME** | free chaos (0) to the model's own repeating orbit (1); plus CV on J6 |
 | **AD** | envelope attack and decay | **SR** | envelope sustain and release |
 | **B1 PITCHED** | the twelve that hold a pitch | **B2 WILD** | the twelve that wander |
@@ -136,6 +136,10 @@ How much that does depends on the model:
 | **J6** | TAME CV, ±5 V across the knob's travel | **J10** | audio R (Y) |
 
 The rings show each knob plus its CV.
+
+TUNE is for trimming. Each model sits its own distance off the note, so play a note
+into J3 and turn TUNE until the one you're on is in tune. With nothing in J3, Secret
+plays around C3. (Up to v1.2.0, TUNE ran the whole five octaves from 27.5 to 880 Hz.)
 
 ## Seeing it
 
