@@ -86,7 +86,9 @@ Notes:
   his Alchemy Lab (`28f3f16`) and his Teensy. Played on 2026-12-13: quantised, but 20 to 40
   cents off by an amount that depends on the model. So, his decision that day, TUNE is now
   a fine tune in the source, two semitones either side of C3 at its centre, unquantised,
-  with V/OCT setting the note and the octave; on his Alchemy Lab since that day (`d183bba`) and and on his Teensy the same day (`eurorack_modules` `af6b0f9`): "the tuning work really well". The record,
+  with V/OCT setting the note and the octave; on his Alchemy Lab since that day (`d183bba`) and on his Teensy the same day (`eurorack_modules` `af6b0f9`): "the tuning work really well". Since
+  2026-12-17 both also show the eight models TAME has no hold on: its ring stays dark on the
+  Alchemy Lab (`e23c755`), the Teensy's screen reads `TAME --` (`d31dcb2`). The tuning record,
   with which models hold a note, is `docs/SECRET.md`, "Tuning by the knob". v1.2.0 is
   still the release.
   It is the other exception to "a panel STL": it runs on the Alchemy Lab, flashed over
