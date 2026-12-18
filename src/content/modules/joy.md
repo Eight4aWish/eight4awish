@@ -13,13 +13,13 @@ status: built
 firmware: >-
   https://github.com/Eight4aWish/eurorack_daisy_patch_init/tree/main/daisy_braids_oled
 binary: >-
-  https://github.com/Eight4aWish/eurorack_daisy_patch_init/releases/download/joy-v1.4.0/joy.bin
+  https://github.com/Eight4aWish/eurorack_daisy_patch_init/releases/download/joy-v1.5.0/joy.bin
 extraBinaries:
   - label: Joy Lite
     url: >-
       https://github.com/Eight4aWish/eurorack_daisy_patch_init/releases/download/joy_lite-v1.4.0/joy_lite.bin
     version: v1.4.0
-firmwareVersion: v1.4.0
+firmwareVersion: v1.5.0
 flash:
   intro: >-
     This firmware is too big for the Daisy’s internal flash, so it runs from the
@@ -72,12 +72,16 @@ The front panel is written in Python (build123d); the same file exports the STL 
 
 The oscillator is digital, but its V/oct CV input is analog and needs calibrating.
 
-1. Hold **B7 while powering up** to enter calibration.
+1. Unpatch **FM** (CV\_8), then hold **B7 while powering up** to enter calibration.
 1. The screen reads `CALIBRATE 1V` — patch a **1 V** reference (C1) to V/Oct and press **B7**.
 1. It reads `CALIBRATE 3V` — patch **3 V** (C3, two octaves up) and press **B7**.
 1. `DONE`. The result is solved, saved to flash and used immediately.
 
-It persists across power cycles, stored alongside your last-used patch. A bad capture — nothing patched, or the wrong voltage — is rejected and the previous calibration kept, so the routine can't leave the module mistracking. If you never calibrate, sensible measured defaults are used.
+`DONE` shows two figures in cents: `OCT`, how far this module's V/Oct input was from a true volt per octave, and `FM`, the detune its empty FM jack was adding. Both are now corrected.
+
+It persists across power cycles. A bad capture — nothing patched, or the wrong voltage — shows `FAIL` and saves nothing, so the routine can't leave the module mistracking. If you never calibrate, sensible measured defaults are used.
+
+Coming from v1.4? Your calibration carries over. Calibrate once more with FM empty to get the FM correction. Joy Lite, below, is still v1.4.0 and calibrates as it always did.
 
 ### Patching tips
 

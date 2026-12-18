@@ -35,7 +35,7 @@ tagged release and a downloadable binary.
 | Module | Repo | Firmware | Platform | Version | Based on | Licence |
 |---|---|---|---|---|---|---|
 | **Sorrow** | `eurorack_daisy_patch_init` | `daisy_grids/` | Daisy Patch Submodule | v2.4.1 | MI Grids | GPL-3.0-or-later |
-| **Joy** | `eurorack_daisy_patch_init` | `daisy_braids_oled/` | Daisy Patch Submodule | v1.4.0 | MI Braids | MIT |
+| **Joy** | `eurorack_daisy_patch_init` | `daisy_braids_oled/` | Daisy Patch Submodule | v1.5.0 | MI Braids | MIT |
 | **Joy Lite** | `eurorack_daisy_patch_init` | `daisy_joy_lite/` | Daisy Patch Submodule | v1.4.0 | MI Braids | MIT |
 | **Girl** | `eurorack_modules` | `src/ksoloti_elements/` | Ksoloti Big Genes | v1.2.3 | MI Elements | MIT |
 | **Silver** | `tiliqua` | `gateware/src/top/silver/` | Tiliqua (FPGA) | mesh-0.6 | original | CERN-OHL-S-2.0 |
@@ -47,8 +47,13 @@ tagged release and a downloadable binary.
 | **Wish on Daisy patch.Init()** | `eurorack_daisy_patch_init` | `daisy_beads_patch_init/` | Daisy Patch Submodule | v1.0.0 | MI Beads | MIT |
 
 Notes:
-- **Joy / Joy Lite** are one macro-oscillator generation on shared DSP and calibration,
-  so they carry the same version. Joy is the 48-model OLED version; Joy Lite is
+- **Joy / Joy Lite** are one macro-oscillator generation on shared DSP and calibration.
+  **Joy v1.5.0, 2026-12-18** (tag `joy-v1.5.0` on `f24b487`, with its NOTICES): one V/Oct
+  calibration per module (`common/unit_cal.h`), which also measures the empty FM jack; `FAIL` in
+  place of a silent fallback; libDaisy v9.0.0. The released file is a clean build that anyone can
+  reproduce byte for byte (steps in its README and release notes), played by David that day
+  ("sounds fine"). Joy Lite's release is still v1.4.0, with the same changes in the source,
+  not yet flashed. Joy is the 48-model OLED version; Joy Lite is
   screenless, a curated 16 models. Joy Lite has no page of its own — it ships as an
   extra binary on Joy's page.
 - **Silver / Gold** share the `mesh/` 2D-mesh base and ship as one site page
