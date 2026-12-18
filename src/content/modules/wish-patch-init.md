@@ -50,7 +50,7 @@ flash:
     - label: Daisy Web Programmer
       url: https://flash.daisy.audio
   note: >-
-    On a Mac, Finder writes a hidden twin of the file — ._wish_patch_init-v1.0.0.bin
+    On a Mac, Finder writes a hidden twin of the file — ._wish_patch_init-v1.1.0.bin
     — and it confuses the bootloader. After copying, delete it in Terminal with
     `rm -f /Volumes/DAISY/._*`. Building from source? `make program-dfu` flashes
     over USB during the bootloader's two-second window after a reset.
