@@ -78,7 +78,7 @@ Notes:
   and a notices file each. Panel: `build123d/panels/daisy_neural.py`.
 - **Secret** (*seven for a secret*) is a chaotic-attractor oscillator: twenty-four models,
   V/oct and TAME, on the Alchemy SDK. It succeeds the Teensy **Chaos**, whose six attractors are
-  its first bank, and since 2026-11-11 runs on that Teensy's hardware too (below). Released 2026-10-02 (page, tag `secret-v1.0.0`); its video, `Y63HBeIlHHY`, was published 2026-12-18 and is on the page.
+  its first bank, and since 2026-11-11 runs on that Teensy's hardware too (below). Released 2026-10-02 (page, tag `secret-v1.0.0`); its video, `Y63HBeIlHHY`, was published 2026-12-18 and is on the page. Listed the same day on Daisy's Community Garden (bell.daisy.audio/garden), the first firmware there for the Alchemy Lab.
   **v1.2.0, 2026-12-10** (tag `secret-v1.2.0`, with its NOTICES): **twenty-four models on
   two buttons**, B1 PITCHED the twelve that hold a pitch and B2 WILD the twelve that wander,
   twelve of them new; top notes about three and a half semitones higher. It ran on the
