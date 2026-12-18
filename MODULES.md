@@ -44,7 +44,7 @@ tagged release and a downloadable binary.
 | **Mirth** | `eurorack_daisy_patch_init` | `daisy_neural/` | Daisy Patch Submodule | v1.1.0 | NAM A2-Lite (Keith Shepherd's engine, MIT) | MIT |
 | **Mirth Lite** | `eurorack_daisy_patch_init` | `daisy_neural/` (`make LITE=1`) | Daisy Patch Submodule | v1.1.0 | as Mirth | MIT |
 | **Wish on Alchemy Lab** | `eurorack_daisy_patch_init` | `daisy_beads/` | Alchemy Lab | v1.0.0 | MI Beads | MIT |
-| **Wish on Daisy patch.Init()** | `eurorack_daisy_patch_init` | `daisy_beads_patch_init/` | Daisy Patch Submodule | v1.0.0 | MI Beads | MIT |
+| **Wish on Daisy patch.Init()** | `eurorack_daisy_patch_init` | `daisy_beads_patch_init/` | Daisy Patch Submodule | v1.1.0 | MI Beads | MIT |
 
 Notes:
 - **Joy / Joy Lite** are one macro-oscillator generation on shared DSP and calibration.
@@ -117,7 +117,7 @@ Notes:
   default build, with `wish-v1.0.0-NOTICES.txt`); the video is to follow. Like Secret it
   runs on the Alchemy Lab's own panel; the site image is a series-style render
   (`build123d/panels/alchemy_wish.py`).
-- **Wish on Daisy patch.Init()** is Wish on a **stock** patch.init, no OLED (`daisy_beads_patch_init/`): the same Beads DSP, pot laws and load governor as `daisy_beads/`, `BOOT_SRAM` through the Daisy bootloader. Four knobs on three layers with catch (PLAY toggle down: TIME, SIZE, DENSITY, PITCH; TONE toggle up: SHAPE, DRY/WET, FEEDBACK, REVERB; RANDOM while B7 is held), B7 tap FREEZE, B7 held 2 s SETTINGS (quality, input, gate out), Joy's V/OCT calibration; settings at QSPI 0x7E0000, clear of Joy's 0x7F0000. Released 2026-10-12 (page `/modules/wish-patch-init/`, tag `wish_patch_init-v1.0.0`, bin + NOTICES). Bench 2026-10-12: steps 1–5 of its README checklist pass; load and saving not run. Panel and render `build123d/panels/daisy_wish_patch_init.py`. The two pages are titled **Wish on Alchemy Lab** (`/modules/wish/`, the promoted URL, kept) and **Wish on Daisy patch.Init()**; the Alchemy page is dated a day later so it leads the front page.
+- **Wish on Daisy patch.Init()** is Wish on a **stock** patch.init, no OLED (`daisy_beads_patch_init/`): the same Beads DSP, pot laws and load governor as `daisy_beads/`, `BOOT_SRAM` through the Daisy bootloader. Four knobs on three layers with catch (PLAY toggle down: TIME, SIZE, DENSITY, PITCH; TONE toggle up: SHAPE, DRY/WET, FEEDBACK, REVERB; RANDOM while B7 is held), B7 tap FREEZE, B7 held 2 s SETTINGS (quality, input, gate out), Joy's V/OCT calibration; settings at QSPI 0x7E0000, clear of Joy's 0x7F0000. Released 2026-10-12 (page `/modules/wish-patch-init/`, tag `wish_patch_init-v1.0.0`, bin + NOTICES). **v1.1.0, 2026-12-18** (tag `wish_patch_init-v1.1.0` on `f3ccfbd`, with its NOTICES): the module's V/OCT calibration, shared with Joy, on libDaisy v9.0.0; a clean build that reproduces byte for byte (SHA-256 `6d0c0d44…aeb01868`), played by David first ("sounds fine"). Bench 2026-10-12: steps 1–5 of its README checklist pass; load and saving not run. Panel and render `build123d/panels/daisy_wish_patch_init.py`. The two pages are titled **Wish on Alchemy Lab** (`/modules/wish/`, the promoted URL, kept) and **Wish on Daisy patch.Init()**; the Alchemy page is dated a day later so it leads the front page.
 
 ## Built, page drafted
 

@@ -14,9 +14,9 @@ status: built
 firmware: >-
   https://github.com/Eight4aWish/eurorack_daisy_patch_init/tree/main/daisy_beads_patch_init
 binary: >-
-  https://github.com/Eight4aWish/eurorack_daisy_patch_init/releases/download/wish_patch_init-v1.0.0/wish_patch_init-v1.0.0.bin
+  https://github.com/Eight4aWish/eurorack_daisy_patch_init/releases/download/wish_patch_init-v1.1.0/wish_patch_init-v1.1.0.bin
 extraBinaries: []
-firmwareVersion: v1.0.0
+firmwareVersion: v1.1.0
 flash:
   intro: >-
     Wish runs from the Daisy's SRAM through the Daisy bootloader: a one-time
@@ -165,7 +165,14 @@ high-pass, noon none.
 ## Calibration
 
 Hold B7 through power-on. LED solid: patch 1 V into CV_5 and press B7. LED blinking:
-patch 3 V and press. A flurry means done. Until then it uses a sensible default.
+patch 3 V and press. A flurry means done. Three long blinks mean the capture made no
+sense (nothing patched, or the wrong voltage): nothing is saved, and the module keeps
+what it had. Until it has been calibrated it uses a sensible default.
+
+Since v1.1.0 the calibration belongs to the module, not to Wish: it is stored in its own
+block of the flash, and [Joy](/modules/joy/) reads the same one. Calibrate once with
+either and the other tracks too. A calibration made with v1.0.0 is carried over the first
+time v1.1.0 starts.
 
 ## Differences from Beads
 
