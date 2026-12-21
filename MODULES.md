@@ -360,6 +360,7 @@ Purchased, but the platform rather than the instrument.
 | **Big Genes** | Ksoloti | 20 ✓ | Girl |
 | **Tiliqua** | apf.audio | 6 ✓ | Silver, Gold |
 | **Alchemy Lab** | Hermetic Modular | 12 ✓ | Secret, Wish. Also listed under In the rack, where it runs Hermetic's own firmwares too. |
+| **Legio** | Noise Engineering | 6 ✓ | Nothing yet; bought second-hand 2026-12-21. Daisy Seed2 DFM (STM32H750). Stereo in and out, a calibrated pitch input (−2 to +5 V), a sync/gate input, two knobs each summed with a 0–5 V CV, a push encoder, two three-way switches, two RGB LEDs. Noise Engineering's `open-legio` (MIT) and libDaisy's `daisy_legio.h` both support it. The candidate home for a Secret port. |
 | **Patch Init / Patch Submodule** | Electrosmith | — | Sorrow, Joy, Joy Lite, Mirth, MultiOsc, MultiFX |
 | **AMYboard** | shorepine | — | AMYboard PatchBank |
 | **Oneiroi** (Rebel Technology OWL mk3 inside) | Befaco | 30 ✓ | Nothing yet. The stock firmware is GPL-3 C++ built with OwlProgram, one model per header, with a VCV Rack build for laptop testing and make targets that load to RAM, store to a slot, or emit a sysex file. A modified Oneiroi is on the roadmap; the kit is built and working on stock firmware, so the hardware is ready for it. |
