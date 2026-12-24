@@ -297,7 +297,6 @@ modelled against the real hardware, so those are the most trustworthy of all.
 | **T01 VCO** | Thonk | 4 ✓ | oscillator | **Analogue**, SSI2131 core. Sine, triangle, saw and square outs (10 Vpp), PWM CV, hard sync, linear FM, coarse/fine and an octave switch, 0.5 Hz–8 kHz; an LFO mode down to 200 s. +12 V 30 mA, −12 V 26 mA. Thonk's announcement, as reproduced on matrixsynth 2024-11-21 (thonk.co.uk blocks fetches). So the rack *does* have an analogue VCO that shows PWM, sync and FM. SQR → T03 VCA A. |
 | **T03 Dual VCA** ×2 | Thonk | 6 ✓ | dual VCA | A left, B right. One is the VCA in the CortHex voice. |
 | **BUF (T06)** | Thonk | 4 ◆ | buffered multiple | Precision multiple: three channels of 1-in / 3-out. |
-| **A-121d** | Doepfer | 8 ◆ | dual multimode filter | **To be sold (David, 2026-11-12):** clean and well made, but Swords covers most of it with more character, and its spread trick isn't enough to keep it. Shared Frequency with a Delta spread control; VCF1 has HP, VCF2 has LP, both have BP. Series or parallel. **Cutoffs are under CV four ways:** FCV moves both (~1 V/oct); DCV sets the spread, its depth fixed by an internal trimmer; FCV1 and FCV2 each pass through an attenuator, and FCV2 is normalled from FCV1. **Resonance (Q1, Q2) is knob only.** Out jacks: H1, L2, B2, and the mixer's MxO, which is B1 + B2 unless Mx1 or Mx2 is patched (B1 has no jack of its own). Stops short of self-oscillation from the factory; two internal trimmers allow it. |
 | **A-124** | Doepfer | 8 ✓ | multimode filter (Wasp) | VCF 5, after the EDP Wasp: CD4069 inverters used as op-amps. **Only the cutoff is under CV:** CV 1 (~1 V/oct, no attenuator) and CV 2 (through its attenuator). Res, Lev (input level) and Mix (LP → notch → HP on the LP/HP out) are knob only. Outputs: BP and LP/HP mix. Cannot self-oscillate. Note the variants: A-124 SE, and the A-124-2 SE mini at 4HP. |
 | **A-142-3** | Doepfer | 4 ✓ | AD/AR envelope + VCA | Toggle picks A/D or A/R, a second toggle picks envelope or free-running LFO. Envelope drives a linear VCA. 555 timer + CEM3381. |
 | **A-148** | Doepfer | 4 ✓ | dual sample & hold | S/H or T/H per sub-module by jumper. |
@@ -360,7 +359,8 @@ Purchased, but the platform rather than the instrument.
 | **Big Genes** | Ksoloti | 20 ✓ | Girl |
 | **Tiliqua** | apf.audio | 6 ✓ | Silver, Gold |
 | **Alchemy Lab** | Hermetic Modular | 12 ✓ | Secret, Wish. Also listed under In the rack, where it runs Hermetic's own firmwares too. |
-| **Legio** | Noise Engineering | 6 ✓ | Nothing yet; bought second-hand 2026-12-21. Daisy Seed2 DFM (STM32H750). Stereo in and out; a push encoder and two knobs, each with its own CV jack (the encoder's −2 to +5 V and calibrated to 1 V/oct, the knobs' 0–5 V); a gate/sync jack; two three-way switches; two RGB LEDs. Noise Engineering's `open-legio` (MIT) and libDaisy's `daisy_legio.h` both support it. The candidate home for a Secret port. |
+| **Legio** | Noise Engineering | 6 ✓ | Nothing yet; bought second-hand 2026-12-21, arrived 2026-12-24. Daisy Seed2 DFM (STM32H750). Stereo in and out; a push encoder and two knobs, each with its own CV jack (the encoder's −2 to +5 V and calibrated to 1 V/oct, the knobs' 0–5 V); a gate/sync jack; two three-way switches; two RGB LEDs. Noise Engineering's `open-legio` (MIT) and libDaisy's `daisy_legio.h` both support it. The candidate home for a Secret port. |
+| **FM-1** | M-VAVE | — | Nothing yet; arrived 2026-12-24. A small desktop FM synth with keys, to go behind a Eurorack panel: first a gate in through its key contacts, perhaps later the board cut down. |
 | **Patch Init / Patch Submodule** | Electrosmith | — | Sorrow, Joy, Joy Lite, Mirth, MultiOsc, MultiFX |
 | **AMYboard** | shorepine | — | AMYboard PatchBank |
 | **Oneiroi** (Rebel Technology OWL mk3 inside) | Befaco | 30 ✓ | Nothing yet. The stock firmware is GPL-3 C++ built with OwlProgram, one model per header, with a VCV Rack build for laptop testing and make targets that load to RAM, store to a slot, or emit a sysex file. A modified Oneiroi is on the roadmap; the kit is built and working on stock firmware, so the hardware is ready for it. |
@@ -392,6 +392,5 @@ ownership. The "Neutron" in the video and Resolve notes is iZotope's mixing plug
 
 Sources: manufacturer and retailer pages, checked 2026-09-18. doepfer.de and
 modulargrid.net are blocked by this session's proxy, so Doepfer figures come from
-retailers and are the least certain of the ✓ set. The A-124 and A-121d rows were later
-checked against doepfer.de, and the A-124 against its manual too (2026-10-17): 8 HP
-each, as listed.
+retailers and are the least certain of the ✓ set. The A-124 row was later checked
+against doepfer.de and its manual (2026-10-17): 8 HP, as listed.
