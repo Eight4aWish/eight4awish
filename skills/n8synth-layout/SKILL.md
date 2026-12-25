@@ -76,22 +76,38 @@ and on 10HP, and nothing at all on 4HP.
 
 Work in signal order, and copy the shape of `references/example/buffer.json`:
 
-- **Chips straddle the gap:** pin 1 at the top on `e`, numbering down, then back up `f`. A TL072 at
-  row 6 has pin 1 at `6e`, pin 4 at `9e`, pin 5 at `9f`, and pin 8 at `6f`.
+- **Chips straddle the gap.** Chips should be rotated so that the power pins are adjacent to the
+  appropriate power rail: V+ on the left, V- on the right. For example, a TL072 placed at row 7
+  should be rotated 180 degrees relative to the board, so that pin 8 (V+) is at `10e` and
+  pin 4 (V-) is at `7f`. This allows for short wires from the chip to the power rails.
 - **Count holes.** A half-row is one node of five holes, and a chip pin takes one. A net that needs
-  more than the row offers continues along a wire to a spare row.
-- **Same net, both halves?** It needs a wire across the gap. Otherwise it's two nodes.
-- **Decouple at the pin:** from the chip's supply row to a ground on the near rail.
-- **Parts take the near rail.** Both rails carry ground, so a part on the right half grounds on
-  `pwrR`. A supply is the one reason to cross: pin 8 sits on the right and +12 V only on the left.
-- **Panel signals:** the deck's wire is in the edge position's outer hole, and a wire from its inner
-  hole carries the signal into the main area.
-- **Deck ground:** jack sleeves (on pad C, linked to D) and pot grounds go to the deck's D bus.
-  Wire one position on that bus to ground, or the bus reaches nothing: a jack's pad C will do.
-  `references/board.md` says which leg of each part goes on which pad.
-- **Think about the real part.** A resistor lying flat wants about three holes of span; adjacent
-  rows means standing it on end. The checks can't see a part that doesn't fit, so say where you
-  rely on one standing up.
+  more holes than the row offers continues via a wire to a spare row.
+- **Same net, both halves?** It needs a wire across the gap. Otherwise, it's two separate nodes.
+- **Decouple at the pin.** Place the decoupling capacitor between the chip's supply row and
+  ground on the near rail.
+- **Parts take the near rail.** Both rails carry ground, so a part on the right half connects to
+  ground on `pwrR`, and a part on the left half connects to ground on `pwrL`. Chips must be
+  orientated so that their supply pins are adjacent to the appropriate power rails, as described
+  in the first rule. Only cross the gap for a supply connection when the required supply voltage
+  is not available on the near rail and the component cannot be reorientated to avoid crossing.
+- **Panel signals.** The deck's wire occupies the edge position's outer hole, and a wire from
+  its inner hole carries the signal into the main area.
+- **Deck ground.** Jack sleeves (on pad C, linked to D) and pot grounds go to the deck's D bus.
+  Wire one position on that bus to ground; otherwise, the bus reaches nothing. A jack's pad C
+  will do. `references/board.md` specifies which leg of each part goes on which pad.
+- **Think about the real part.** A resistor lying flat requires a span of about three holes;
+  placing it across adjacent rows means standing it on end. The checks can't detect a part
+  that doesn't physically fit, so state where you rely on a component standing upright.
+- **Leaded components must not bridge chips.** A leaded component, such as a resistor, capacitor
+  or diode, must not be placed so that it bridges or passes over a chip.
+- **Leaded components must not cross each other.** Component leads are not insulated and must
+  not cross each other on the board. Insulated wires may cross or run under component leads
+  if needed. If there is no other solution, resistors and diodes may, as an exception, be
+  mounted vertically, spanning no more than three holes, to cross the lead of another component.
+- **Prefer horizontal and vertical placements.** Whenever possible, leaded components and
+  wires should be placed so that they run horizontally or vertically across the board.
+  Diagonal placements may be used as an exception when horizontal or vertical placements
+  are not possible.
 
 ### 5. Order the build
 
