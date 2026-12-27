@@ -116,7 +116,7 @@ Notes:
   David's Legio since that day ("works fine"). Page `/modules/secret-legio/`; its video is the
   Legio one, with Braids. The third exception to "a panel STL": it runs under the Legio's own
   panel. Its face mask (`build123d/panels/legio_mask.py`) is a draft, not yet printed or checked
-  on the module, and the site image is that mask, fitted.
+  on the module. The site image is a series-style render (`build123d/panels/legio_secret.py`).
 - **Wish** (*eight for a wish*, the line the channel is named from) is **Mutable
   Instruments Beads** on the Alchemy Lab, ported as soon as Mutable published the source
   on 2026-10-12 in Émilie's time zone (`pichenettes/eurorack` `d8f4739`, MIT; committed

@@ -94,6 +94,10 @@ TAME does to each one.
 
 ## Controls
 
+The picture puts Secret's names on the Legio's layout. The module itself keeps Noise
+Engineering's panel, and the tables give both. A slip-on face mask with Secret's names
+is drawn, but not yet printed.
+
 | Control | Job |
 | --- | --- |
 | **Knob 1 + CV 1** | **CHAOS**: the attractor's main parameter |
@@ -148,13 +152,6 @@ turns.
   and Moore–Spiegel 1.1 kHz. Above that the note stops rising.
 - **CV is read at control rate**, so there is no audio-rate FM.
 - **There is no FREEZE** yet, and the audio inputs do nothing.
-
-## The mask
-
-The picture is a face mask I'm drawing for the Legio: a thin printed sheet over the
-module's own panel, held by the four rack screws, with Secret's names on it. It's a
-draft, not yet printed or checked on the module, so there's no STL yet. Secret works
-the same without it.
 
 ## Provenance
 
