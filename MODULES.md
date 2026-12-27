@@ -45,6 +45,7 @@ tagged release and a downloadable binary.
 | **Mirth Lite** | `eurorack_daisy_patch_init` | `daisy_neural/` (`make LITE=1`) | Daisy Patch Submodule | v1.1.0 | as Mirth | MIT |
 | **Wish on Alchemy Lab** | `eurorack_daisy_patch_init` | `daisy_beads/` | Alchemy Lab | v1.0.0 | MI Beads | MIT |
 | **Wish on Daisy patch.Init()** | `eurorack_daisy_patch_init` | `daisy_beads_patch_init/` | Daisy Patch Submodule | v1.1.0 | MI Beads | MIT |
+| **Secret on Legio** | `eurorack_daisy_patch_init` | `legio_chaos/` | Noise Engineering Legio | v1.0.0 | Secret, on open-legio | MIT |
 
 Notes:
 - **Joy / Joy Lite** are one macro-oscillator generation on shared DSP and calibration.
@@ -106,6 +107,16 @@ Notes:
   Lorenz, Chua and Lorenz–Lü–Chen free; B2 unused (it was Auto/Force/Sync); 480 MHz
   with every step cap re-measured; zero-crossing note starts, and a gate re-seeds only
   from silence. Played on David's module before release.
+- **Secret on Legio** is Secret on Noise Engineering's 6HP Legio (`legio_chaos/`): the same
+  `chaos_core`, unchanged, on Noise Engineering's `open-legio` (MIT) in place of libDaisy, with
+  the AD/SR envelope kept as Braids has it. **v1.0.0, 2026-12-27** (tag `secret_legio-v1.0.0` on
+  `ef5f4e5`, with its NOTICES, which also carry newlib's linked routines): 110,692 bytes of the
+  H750's 128 KB internal flash, flashed through the STM32's ROM bootloader. The released file is
+  a clean build that gives the same file from any folder (SHA-256 `cff60feb…`), the file on
+  David's Legio since that day ("works fine"). Page `/modules/secret-legio/`; its video is the
+  Legio one, with Braids. The third exception to "a panel STL": it runs under the Legio's own
+  panel. Its face mask (`build123d/panels/legio_mask.py`) is a draft, not yet printed or checked
+  on the module, and the site image is that mask, fitted.
 - **Wish** (*eight for a wish*, the line the channel is named from) is **Mutable
   Instruments Beads** on the Alchemy Lab, ported as soon as Mutable published the source
   on 2026-10-12 in Émilie's time zone (`pichenettes/eurorack` `d8f4739`, MIT; committed
@@ -359,7 +370,7 @@ Purchased, but the platform rather than the instrument.
 | **Big Genes** | Ksoloti | 20 ✓ | Girl |
 | **Tiliqua** | apf.audio | 6 ✓ | Silver, Gold |
 | **Alchemy Lab** | Hermetic Modular | 12 ✓ | Secret, Wish. Also listed under In the rack, where it runs Hermetic's own firmwares too. |
-| **Legio** | Noise Engineering | 6 ✓ | **Secret**, a first build, on the module since 2026-12-27 and working: `eurorack_daisy_patch_init` `legio_chaos/`, on `open-legio`, 110,692 bytes of its 128 KB. Bought second-hand 2026-12-21, arrived 2026-12-24. Daisy Seed2 DFM (STM32H750). Stereo in and out; a push encoder and two knobs, each with its own CV jack (the encoder's −2 to +5 V and calibrated to 1 V/oct, the knobs' 0–5 V); a gate/sync jack; two three-way switches; two RGB LEDs. Noise Engineering's `open-legio` (MIT) and libDaisy's `daisy_legio.h` both support it. |
+| **Legio** | Noise Engineering | 6 ✓ | **Secret on Legio v1.0.0**, released and on the module since 2026-12-27, working: `eurorack_daisy_patch_init` `legio_chaos/`, on `open-legio`, 110,692 bytes of its 128 KB (above, under Released). Bought second-hand 2026-12-21, arrived 2026-12-24. Daisy Seed2 DFM (STM32H750). Stereo in and out; a push encoder and two knobs, each with its own CV jack (the encoder's −2 to +5 V and calibrated to 1 V/oct, the knobs' 0–5 V); a gate/sync jack; two three-way switches; two RGB LEDs. Noise Engineering's `open-legio` (MIT) and libDaisy's `daisy_legio.h` both support it. |
 | **FM-1** | M-VAVE | — | Nothing yet; arrived 2026-12-24. A small desktop FM synth with keys, to go behind a Eurorack panel: first a gate in through its key contacts, perhaps later the board cut down. |
 | **Patch Init / Patch Submodule** | Electrosmith | — | Sorrow, Joy, Joy Lite, Mirth, MultiOsc, MultiFX |
 | **AMYboard** | shorepine | — | AMYboard PatchBank |

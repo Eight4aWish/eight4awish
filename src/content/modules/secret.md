@@ -60,6 +60,8 @@ periodic tone. The interesting part is the middle.
 
 It runs on the **Hermetic Modular Alchemy Lab**, an open DSP platform with a Daisy
 inside, six knobs with LED rings, three buttons and six CV jacks.
+*On a Noise Engineering Legio? Secret runs there too:
+[Secret on Legio](/modules/secret-legio/).*
 
 Named — like everything here — after the nursery rhyme: *seven for a secret, never to*
 *be told*. A system that is completely determined, and still can't be predicted. Not

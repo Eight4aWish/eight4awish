@@ -14,6 +14,7 @@ Released: each has a page and firmware to download, and the newest are still wai
 <!-- generated:released -->
 | | Module | Runs on | Version | Links |
 | --- | --- | --- | --- | --- |
+| <a href="https://eight4awish.com/modules/secret-legio/"><img src="public/opt/legio_secret_flat.med.webp" alt="Secret on Legio panel" height="150"></a> | **[Secret on Legio](https://eight4awish.com/modules/secret-legio/)**<br>Secret's twenty-four chaotic oscillators on Noise Engineering's 6HP Legio. | Legio | v1.0.0 | [Source](https://github.com/Eight4aWish/eurorack_daisy_patch_init/tree/main/legio_chaos) |
 | <a href="https://eight4awish.com/modules/mirth-filters/"><img src="public/opt/daisy_neural_flat.med.webp" alt="Mirth (filters) panel" height="150"></a> | **[Mirth (filters)](https://eight4awish.com/modules/mirth-filters/)**<br>Two filters from my rack, a Doepfer Wasp and a Behringer Swords, as neural networks with cutoff and resonance as knobs, on a Daisy patch.Init(). | Patch Submodule | v1.1.0 | [Video](https://youtu.be/zS3feK6k1TE) · [Source](https://github.com/Eight4aWish/eurorack_daisy_patch_init/tree/main/daisy_neural) |
 | <a href="https://eight4awish.com/modules/wish/"><img src="public/opt/alchemy_wish_flat.med.webp" alt="Wish on Alchemy Lab panel" height="150"></a> | **[Wish on Alchemy Lab](https://eight4awish.com/modules/wish/)**<br>Granular textures for the Alchemy Lab, based on Mutable Instruments Beads — freeze and seed. | Alchemy Lab | v1.0.0 | [Video](https://youtu.be/D-5XmIFGvwI) · [Source](https://github.com/Eight4aWish/eurorack_daisy_patch_init/tree/main/daisy_beads) |
 | <a href="https://eight4awish.com/modules/wish-patch-init/"><img src="public/opt/daisy_wish_patch_init_flat.med.webp" alt="Wish on Daisy patch.Init() panel" height="150"></a> | **[Wish on Daisy patch.Init()](https://eight4awish.com/modules/wish-patch-init/)**<br>Granular textures for a stock Daisy patch.Init(), based on Mutable Instruments Beads. | Patch Submodule | v1.1.0 | [Video](https://youtu.be/D-5XmIFGvwI) · [Source](https://github.com/Eight4aWish/eurorack_daisy_patch_init/tree/main/daisy_beads_patch_init) |
@@ -79,7 +80,7 @@ Everything built or designed, the hardware in the rack and which repo each thing
 <!-- generated:repos -->
 | Repo | What it holds |
 | --- | --- |
-| [eurorack_daisy_patch_init](https://github.com/Eight4aWish/eurorack_daisy_patch_init) | Firmware for the Daisy patch.Init() and the Alchemy Lab: Joy, Sorrow, Mirth, Secret, Wish and more. |
+| [eurorack_daisy_patch_init](https://github.com/Eight4aWish/eurorack_daisy_patch_init) | Firmware for the Daisy patch.Init(), the Alchemy Lab and the Legio: Joy, Sorrow, Mirth, Secret, Wish and more. |
 | [eurorack_modules](https://github.com/Eight4aWish/eurorack_modules) | Firmware for modules on Teensy, Pico, ESP32, Ksoloti and AMYboard: Girl, Boy, CortHex and more. |
 | [eurorack_electronics](https://github.com/Eight4aWish/eurorack_electronics) | Analogue designs and breadboard layouts: the Dual Pingable LPG, and the board behind Boy. |
 | [build123d](https://github.com/Eight4aWish/build123d) | Panels as code: the Eurorack front panels, plus cable and headphone holders. |
