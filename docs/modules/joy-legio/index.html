@@ -1,0 +1,271 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Joy on Legio — Eight4aWish</title><meta name="description" content="Joy's 48 macro-oscillator models, from Braids, on Noise Engineering's 6HP Legio."><link rel="canonical" href="https://eight4awish.com/modules/joy-legio/"><!-- so a link pasted into YouTube, Reddit or Discord shows the artwork.
+     Module pages pass their PANEL RENDER, not the photo, and the two are not
+     interchangeable: a photo is of the module in a rack, and where a module runs
+     on someone else's board the photo is of THEIR panel. Girl runs on a Ksoloti
+     Big Genes, so its photo is a Big Genes front panel - which is what Discord
+     was showing for /modules/girl. The render is always the module's own. --><meta property="og:type" content="website"><meta property="og:title" content="Joy on Legio — Eight4aWish"><meta property="og:description" content="Joy's 48 macro-oscillator models, from Braids, on Noise Engineering's 6HP Legio."><meta property="og:image" content="https://eight4awish.com/opt/legio_joy_flat.og.jpg"><meta property="og:url" content="https://eight4awish.com/modules/joy-legio/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Joy on Legio — Eight4aWish"><meta name="twitter:description" content="Joy's 48 macro-oscillator models, from Braids, on Noise Engineering's 6HP Legio."><meta name="twitter:image" content="https://eight4awish.com/opt/legio_joy_flat.og.jpg"><link rel="stylesheet" href="/_astro/Base.CwYbVU1P.css"></head><body><header class="site"><div class="wrap"><a class="brand" href="/">Home</a><nav class="site"><a href="/modules/" class="on">Modules</a><a href="/tutorials/">Tutorials</a><a href="/notes/">Notes</a><a href="/about/">About</a></nav></div></header><main class="wrap"><div class="crumb"><a href="/modules/">Modules</a> / Joy on Legio</div><h1 style="margin:6px 0 4px">Joy on Legio</h1><div class="chips" style="margin-bottom:14px"><span class="chip acc">Legio</span><span class="chip">Oscillator</span></div><p class="sub">Joy&#39;s 48 macro-oscillator models, from Braids, on Noise Engineering&#39;s 6HP Legio.</p><div class="hero-video pending"><img src="/opt/legio_joy_flat.med.webp" alt="" loading="lazy" decoding="async"><span class="badge">Video coming soon</span></div><div class="dl" style="margin-top:22px"><a class="btn" href="https://github.com/Eight4aWish/eurorack_daisy_patch_init/releases/download/joy_legio-v1.0.0/joy_legio-v1.0.0.bin">Download firmware v1.0.0</a><a class="btn ghost" href="https://github.com/Eight4aWish/eurorack_daisy_patch_init/tree/main/legio_braids" target="_blank" rel="noopener">Source on GitHub</a></div><p class="tiny">Sequence it with <a href="/tutorials/strudel/">Strudel</a>.</p><div class="prose"><h2 id="overview">Overview</h2>
+<p><strong>Joy</strong> is a macro oscillator: 48 models, from classic analog shapes to FM, vowels,
+plucked strings, drums and noise, each with two parameters, TIMBRE and COLOR, on the
+two knobs. It’s based on <strong>Mutable Instruments Braids</strong> by Émilie Gillet, and the
+sound engine is Braids’ own code, unchanged, at its own 96 kHz.</p>
+<p>This is Joy on <strong>Noise Engineering’s Legio</strong>, a 6HP module with a Daisy inside, an
+encoder, two knobs, two three-way switches and two colour LEDs. It has all 48 models,
+in Joy’s eight banks, and the panel works the same way as
+<a href="/modules/secret-legio/">Secret on Legio</a>’s. <em>On a Daisy patch.Init()? Joy started
+there: <a href="/modules/joy/">Joy</a>.</em></p>
+<p>Named, like everything here, after the nursery rhyme: <em>one for sorrow, two for joy</em>.
+Not affiliated with, or endorsed by, Mutable Instruments or Noise Engineering.</p>
+<h2 id="forty-eight-models">Forty-eight models</h2>
+<p>The models are in eight banks, the sections of the Braids manual. <strong>Left switch up</strong>
+holds the first four banks, 27 models, and <strong>down</strong> the other four, 21 models. The
+encoder steps through the half, one model a click, from one bank into the next, and
+each half remembers where you left it. The left LED shows the bank and the right LED
+the model in it.</p>
+<p><strong>Left switch up:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Right LED</th>
+<th>ANALOG, left LED white</th>
+<th>SYNC+3X, yellow</th>
+<th>STACK+FM, orange</th>
+<th>FLT+VOX, red</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>orange</strong></td>
+<td>CSAW</td>
+<td>Square sync</td>
+<td>Buzz</td>
+<td>LP filter</td>
+</tr>
+<tr>
+<td><strong>yellow</strong></td>
+<td>Morph</td>
+<td>Saw sync</td>
+<td>Ring mod</td>
+<td>Peak filter</td>
+</tr>
+<tr>
+<td><strong>blue</strong></td>
+<td>Saw/square</td>
+<td>Triple saw</td>
+<td>Saw swarm</td>
+<td>BP filter</td>
+</tr>
+<tr>
+<td><strong>magenta</strong></td>
+<td>Fold</td>
+<td>Triple square</td>
+<td>Saw comb</td>
+<td>HP filter</td>
+</tr>
+<tr>
+<td><strong>green</strong></td>
+<td>Sub square</td>
+<td>Triple triangle</td>
+<td>Harmonics</td>
+<td>VOSIM</td>
+</tr>
+<tr>
+<td><strong>white</strong></td>
+<td>Sub saw</td>
+<td>Triple sine</td>
+<td>FM</td>
+<td>Vowel</td>
+</tr>
+<tr>
+<td><strong>red</strong></td>
+<td></td>
+<td></td>
+<td>Feedback FM</td>
+<td>Vowel FOF</td>
+</tr>
+<tr>
+<td><strong>cyan</strong></td>
+<td></td>
+<td></td>
+<td>Chaotic FM</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Left switch down:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Right LED</th>
+<th>PHYSIC, left LED green</th>
+<th>PERCUS, cyan</th>
+<th>WAVES, blue</th>
+<th>NOISE, violet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>orange</strong></td>
+<td>Plucked</td>
+<td>Bell</td>
+<td>Wavetables</td>
+<td>Filtered noise</td>
+</tr>
+<tr>
+<td><strong>yellow</strong></td>
+<td>Bowed</td>
+<td>Drum</td>
+<td>Wave map</td>
+<td>Twin peaks</td>
+</tr>
+<tr>
+<td><strong>blue</strong></td>
+<td>Blown</td>
+<td>Kick</td>
+<td>Wave line</td>
+<td>Clocked noise</td>
+</tr>
+<tr>
+<td><strong>magenta</strong></td>
+<td>Fluted</td>
+<td>Cymbal</td>
+<td>Paraphonic</td>
+<td>Granular cloud</td>
+</tr>
+<tr>
+<td><strong>green</strong></td>
+<td></td>
+<td>Snare</td>
+<td></td>
+<td>Particle noise</td>
+</tr>
+<tr>
+<td><strong>white</strong></td>
+<td></td>
+<td>Question mark</td>
+<td></td>
+<td>Digital modulation</td>
+</tr>
+<tr>
+<td><strong>red</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Toy</td>
+</tr>
+</tbody>
+</table>
+<p>The top half’s banks are warm colours and the bottom half’s cool. What TIMBRE and
+COLOR do on each model is in
+<a href="https://github.com/Eight4aWish/eurorack_daisy_patch_init/blob/main/daisy_braids_oled/README.md#oscillator-banks">Joy’s bank tables</a>.</p>
+<h2 id="controls">Controls</h2>
+<p>The picture puts Joy’s names on the Legio’s layout. The module itself keeps Noise
+Engineering’s panel, and the tables give both.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Knob 1 + CV 1</strong></td>
+<td><strong>TIMBRE</strong></td>
+</tr>
+<tr>
+<td><strong>Knob 2 + CV 2</strong></td>
+<td><strong>COLOR</strong></td>
+</tr>
+<tr>
+<td><strong>Left switch</strong></td>
+<td><strong>Up:</strong> banks 1 to 4. <strong>Down:</strong> banks 5 to 8. <strong>Middle:</strong> the encoder sets <strong>FM depth</strong>, and the model chosen last keeps playing</td>
+</tr>
+<tr>
+<td><strong>Right switch</strong></td>
+<td><strong>Middle:</strong> the encoder does what the left switch says. <strong>Up:</strong> the encoder is <strong>TUNE</strong>, fine only, a whole tone either side in 1.5-cent clicks; a press goes back to true pitch. <strong>Down:</strong> the envelope, <strong>ATTACK</strong> then <strong>DECAY</strong>; a press moves from one to the other</td>
+</tr>
+<tr>
+<td><strong>Encoder press</strong></td>
+<td>With the right switch in the middle: <strong>mute</strong></td>
+</tr>
+<tr>
+<td><strong>Left LED</strong></td>
+<td>The bank’s colour. Dark while the encoder is editing TUNE, the envelope or FM depth</td>
+</tr>
+<tr>
+<td><strong>Right LED</strong></td>
+<td>The model’s colour. While editing, the setting: TUNE in amber, turning green at true pitch; ATTACK in amber and DECAY in blue, brighter as each goes up; FM depth in blue, brighter as it goes up</td>
+</tr>
+<tr>
+<td><strong>Muted</strong></td>
+<td>Both LEDs dark. While editing, the right one still shows the setting</td>
+</tr>
+</tbody>
+</table>
+<p>When both switches are off the middle, the right switch wins.</p>
+<table>
+<thead>
+<tr>
+<th>Jack</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>FSU</strong></td>
+<td>Gate: strikes the model and opens the envelope</td>
+</tr>
+<tr>
+<td><strong>Encoder CV</strong></td>
+<td>V/oct, calibrated by the module at power-on. C3 at 0 V</td>
+</tr>
+<tr>
+<td><strong>CV 1</strong></td>
+<td>TIMBRE, added to knob 1</td>
+</tr>
+<tr>
+<td><strong>CV 2</strong></td>
+<td>COLOR, added to knob 2</td>
+</tr>
+<tr>
+<td><strong>In L</strong></td>
+<td>FM</td>
+</tr>
+<tr>
+<td><strong>Out L</strong></td>
+<td>the voice</td>
+</tr>
+<tr>
+<td><strong>Out R</strong></td>
+<td>the same voice</td>
+</tr>
+</tbody>
+</table>
+<p>Each knob’s CV jack is summed with it in the Legio’s own hardware. In R isn’t used.</p>
+<h2 id="fm">FM</h2>
+<p>In L is Braids’ FM input. <strong>FM depth starts at none</strong>, so you can patch audio or an
+LFO in and blend it in from nothing: put the left switch in the middle and turn the
+encoder. All the way up it is Braids’ full depth, 30 semitones at full scale, which
+is where Joy on the patch.Init() has it fixed. The Legio’s audio inputs are
+AC-coupled, so a steady voltage does nothing. As on Braids, FM moves the pitch once
+every 24 samples, 4,000 times a second.</p>
+<h2 id="the-envelope-and-the-gate">The envelope and the gate</h2>
+<p><strong>ATTACK</strong> and <strong>DECAY</strong> each run from 1 ms to 6 s. The envelope holds open while
+the gate is high, then decays. It starts at a 1 ms attack and a half-second decay.</p>
+<p>With nothing in the gate jack, Joy drones. The first gate hands the voice to the
+envelope, and from then on it plays notes. Unmuting brings the drone back until the
+next gate. The plucked model and the PERCUS bank have their own decay and sound only
+when struck, by a gate or by changing model.</p>
+<h2 id="known-limits">Known limits</h2>
+<ul>
+<li><strong>Nothing is kept over a power cycle.</strong> Each half starts on its first model, with
+TUNE at true pitch and FM depth at none.</li>
+<li><strong>There is no sync input,</strong> and In R does nothing.</li>
+</ul>
+<h2 id="provenance">Provenance</h2>
+<p>Braids is MIT-licensed, © Émilie Gillet (Mutable Instruments). Joy on Legio is built on
+Noise Engineering’s MIT-licensed <a href="https://github.com/noiseeng/open-legio">open-legio</a>,
+their board support for the Legio. Joy itself is MIT. The
+<a href="https://github.com/Eight4aWish/eurorack_daisy_patch_init/tree/main/legio_braids">firmware README</a>
+has the build, and the steps that give the release file byte for byte.</p>
+</div><section class="flash"><h2 class="sec">Flash it — no compiler needed</h2><p class="sub">There is a Daisy Seed inside the Legio, and this firmware runs from its internal flash. So it goes straight on through the STM32's own USB bootloader: no Daisy bootloader, no SD card, no compiler.</p><div class="warn"><b>Read this first —</b> This replaces the Legio's Noise Engineering firmware. Theirs is free, and you can put it back at any time from their firmware page, so note which one your Legio runs before you start.</div><div class="dl"><a class="btn" href="https://github.com/Eight4aWish/eurorack_daisy_patch_init/releases/download/joy_legio-v1.0.0/joy_legio-v1.0.0.bin">Download firmware v1.0.0</a><a class="btn ghost" href="https://flash.daisy.audio" target="_blank" rel="noopener">Daisy Web Programmer</a><a class="btn ghost" href="https://noiseengineering.us/portal/firmware/" target="_blank" rel="noopener">Noise Engineering firmware</a></div><ol class="flashsteps"><li>Download the .bin above.</li><li>With the Legio powered in the rack, connect the Daisy Seed's USB, on the back of the module, to your computer.</li><li>On the Seed, hold BOOT, tap RESET, then let go of BOOT.</li><li>In Chrome, open the Daisy Web Programmer and click Connect. Choose the .bin under "Or select a file from your computer", then click Program.</li><li>Power-cycle. With the left switch up, the left LED lights white and the right one orange: the ANALOG bank's first model, CSAW, droning.</li></ol><div class="note">With dfu-util instead: <code>dfu-util -a 0 -s 0x08000000:leave -D joy_legio-v1.0.0.bin -d ,0483:df11</code>. It can end with <code>Error during download get_status</code> after <code>File downloaded successfully</code>. That's the module restarting into the new firmware, and it's harmless. Don't hold the encoder while you power on: that starts open-legio's hardware test mode, not Joy.</div></section><p class="tiny" style="margin-top:30px">Updated December 2026</p></main><footer class="site"><div class="wrap"><span>© Eight4aWish</span><a href="https://github.com/Eight4aWish">GitHub</a><a href="mailto:info@eight4awish.com">info@eight4awish.com</a><a href="https://buymeacoffee.com/eight4awish">Buy me a coffee</a></div></footer></body></html>
