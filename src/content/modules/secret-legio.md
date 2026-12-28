@@ -11,9 +11,9 @@ panel: /renders/legio_secret_flat.png
 status: built
 firmware: https://github.com/Eight4aWish/eurorack_daisy_patch_init/tree/main/legio_chaos
 binary: >-
-  https://github.com/Eight4aWish/eurorack_daisy_patch_init/releases/download/secret_legio-v1.0.0/secret_legio-v1.0.0.bin
+  https://github.com/Eight4aWish/eurorack_daisy_patch_init/releases/download/secret_legio-v1.1.0/secret_legio-v1.1.0.bin
 extraBinaries: []
-firmwareVersion: v1.0.0
+firmwareVersion: v1.1.0
 flash:
   intro: >-
     There is a Daisy Seed inside the Legio, and this firmware runs from its
@@ -34,8 +34,8 @@ flash:
       In Chrome, open the Daisy Web Programmer and click Connect. Choose the .bin
       under "Or select a file from your computer", then click Program.
     - >-
-      Power-cycle. The left LED lights orange: the first model of the bank the
-      left switch is on.
+      Power-cycle. The left LED shows the bank the left switch is on, white or
+      red, and the right LED lights orange: that bank's first model.
   links:
     - label: Daisy Web Programmer
       url: https://flash.daisy.audio
@@ -43,7 +43,7 @@ flash:
       url: https://noiseengineering.us/portal/firmware/
   note: >-
     With dfu-util instead: `dfu-util -a 0 -s 0x08000000:leave -D
-    secret_legio-v1.0.0.bin -d ,0483:df11`. It can end with `Error during
+    secret_legio-v1.1.0.bin -d ,0483:df11`. It can end with `Error during
     download get_status` after `File downloaded successfully`. That's the
     module restarting into the new firmware, and it's harmless. Don't hold the
     encoder while you power on: that starts open-legio's hardware test mode,
@@ -72,9 +72,9 @@ Named, like everything here, after the nursery rhyme: *seven for a secret, never
 **Left switch up** plays the twelve models that hold a pitch, and **down** the twelve
 that land near the note and wander round it. The encoder steps through the bank, one
 model a click, and each bank remembers where you left it. The left LED shows the
-model.
+bank, white for PITCHED and red for WILD, and the right LED shows the model.
 
-|  | Left switch up: PITCHED | Left switch down: WILD |
+| Right LED | Left switch up: PITCHED, left LED white | Left switch down: WILD, left LED red |
 | --- | --- | --- |
 | **orange** | Rössler | Genesio–Tesi |
 | **yellow** | Van der Pol | Sprott P |
@@ -105,8 +105,9 @@ is drawn, but not yet printed.
 | **Left switch** | **Up:** the pitched bank. **Down:** the wild bank. **Middle:** the encoder sets **CHAR**, the second parameter, and the bank chosen last keeps playing |
 | **Right switch** | **Middle:** the encoder does what the left switch says. **Up:** the encoder is **TUNE**, a whole tone either side of C3 in 1.5-cent clicks; a press goes back to C3. **Down:** the envelope, **AD** then **SR**; a press moves from one to the other |
 | **Encoder press** | With the right switch in the middle: **mute** |
-| **Left LED** | The model's colour |
-| **Right LED** | TUNE in amber, turning green exactly at C3. AD in yellow and SR in blue, brighter as each goes up. CHAR in blue for a second after a turn. Red while muted. Otherwise, the envelope while gated |
+| **Left LED** | The bank: white for PITCHED, red for WILD. Dark while the encoder is editing TUNE, the envelope or CHAR |
+| **Right LED** | The model's colour. While editing, the setting: TUNE in amber, turning green exactly at C3; AD in yellow and SR in blue, brighter as each goes up; CHAR in blue, brighter as it goes up |
+| **Muted** | Both LEDs dark. While editing, the right one still shows the setting |
 
 When both switches are off the middle, the right switch wins.
 
